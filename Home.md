@@ -11,9 +11,9 @@ Options:
 
 `         -s SCENE, --scene=SCENE               TileID of scene (ex. 198030 for Landsat or 44UPU for Sentinel2)`
 
-`         -d START_DATE, --start_date=START_DATE start date, fmt('20131223')`
+`         -d START_DATE, --start_date=START_DATE start date, fmt('2013-12-23')`
 
-`         -f END_DATE, --end_date=END_DATE      end date, fmt('20131223')`
+`         -f END_DATE, --end_date=END_DATE      end date, fmt('2013-12-23')`
 
 `         -c CLOUDS, --cloudcover=CLOUDS        Set a limit to the cloud cover of the image`
 
