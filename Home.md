@@ -15,13 +15,19 @@ Options:
 
 `         -f END_DATE, --end_date=END_DATE      end date, fmt('2013-12-23')`
 
+`         -o OUTPUT,                             Where to download files`
+
 `         -c CLOUDS, --cloudcover=CLOUDS        Set a limit to the cloud cover of the image`
 
 `         -b BIRD, --sat=BIRD                   Which satellite are you looking for. Available options are: TM, ETM, OLI_TIRS, S2`
 
-`         --output=OUTPUT                       Where to download files`
+`         -l LIST,                              Just list the urls found, don't download`
+
+`         --latest LATEST,                      Choose the most recent image(s) that meet(s) the search criteria`
 
 `         --outputcatalogs=OUTPUTCATALOGS       Where to download metadata catalog files`
+
+Run the script with -h switch for more help usage.
 
 Compatible with python 2.7 and 3.x.
 
