@@ -1,2 +1,4 @@
  - https://github.com/framioco
  - https://github.com/bendv
+ - https://github.com/GreatEmerald
+ - https://github.com/dgketchum
